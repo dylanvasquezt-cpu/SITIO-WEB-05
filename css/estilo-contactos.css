@@ -1,0 +1,399 @@
+@charset "utf-8";
+
+
+:root {
+   --naranja: #FFF3E6;
+    --negro: #E88CA0;
+    --blanco: #FFFFFF;
+    --gris: #E88CA0;
+    --carbon: #a8c49a;
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--fondo);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--negro);
+}
+
+
+
+
+
+.gen-nav {
+    display: flex;
+    align-items: center;
+    background: var(--negro);
+    min-height: 80px;
+    border-radius: 0;
+    border: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    padding: 0 20px;
+    position: relative;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    z-index: 10;
+}
+
+.gen-nav *,
+.gen-nav *::before,
+.gen-nav *::after {
+    box-sizing: border-box;
+}
+
+.gen-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.gen-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-right: auto;
+}
+
+.gen-logo img {
+    height: 70px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.gen-logo a img:hover {
+    transform: scale(1.03);
+}
+
+.gen-logo-text {
+    color: var(--blanco);
+    font-size: 28px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.gen-hamburger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    margin-left: auto;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0;
+}
+
+.gen-hamburger span {
+    display: block;
+    background: var(--blanco);
+    transition: all .3s;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    margin: 3px 0;
+}
+
+.gen-nav > ul {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.gen-nav > ul > li {
+    position: relative;
+}
+
+.gen-nav > ul > li > a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0 25px;
+    height: 80px;
+    color: var(--blanco);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: background .25s, color .25s;
+    white-space: nowrap;
+}
+
+.gen-nav > ul > li > a:hover,
+.gen-nav > ul > li:hover > a,
+.gen-nav > ul > li > a.activo {
+    background: var(--carbon);
+    color: var(--naranja);
+}
+
+.gen-arrow {
+    font-size: .7em;
+    opacity: .8;
+    vertical-align: middle;
+}
+
+
+
+.gen-nav > ul > li > ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--carbon);
+    min-width: 170px;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.18);
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.gen-nav > ul > li:hover > ul {
+    display: block;
+}
+
+.gen-nav > ul > li > ul > li > a {
+    display: block;
+    padding: 12px 18px;
+    color: var(--blanco);
+    font-size: 13px;
+    text-decoration: none;
+    transition: background .2s, color .2s;
+}
+
+.gen-nav > ul > li > ul > li > a:hover {
+    background: var(--naranja);
+    color: var(--blanco);
+}
+
+
+
+.banner-principal {
+    width: 100%;
+    overflow: hidden;
+    background: var(--negro);
+}
+
+.banner-principal img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.formulario {
+    width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    float: right;
+    
+}
+
+.info-contacto { 
+    background-color: #FFF3E6;
+    border-radius: 10px;
+    text-align: center;
+    
+
+    
+}
+
+h5 {
+    color: #FFFFFF;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f7b7c3;
+
+
+}
+
+p {
+    color: #a8c49a;
+    text-align: justify;
+}
+
+
+
+h2 {
+    text-align: center;
+    color: #333;
+    clear:both
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    background-color: #a8c49a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffc89a;
+}
+
+.reiniciar {
+    background-color: #6c757d;
+}
+
+.reiniciar:hover {
+    background-color: #545b62;
+}
+
+
+
+.mapa {
+    width: 1000px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+}
+
+
+
+img[usemap="#Map"] {
+    width: 1000px;
+    height: 100px;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    display: block;
+    transform: none;
+
+
+}
+
+
+
+.footer-link ul li a, 
+.footer-link ul li a:link,
+.footer-link ul li a:visited {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+
+
+.footer-link ul li a,
+.footer-link ul li a:link,
+.footer-link ul li a:visited {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    line-height: 1.2;
+}
+
+   
+
+
+.footer-link ul li a,
+.footer-link ul li a:link,
+.footer-link ul li a:visited {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+
+
+.footer-link ul li a:hover {
+    color: #24282A;
+    transform: translateX(6px);
+}
+
+
+.footer-link ul li a img {
+    transition: transform 0.3s ease;
+}
+
+.footer-link ul li a:hover img {
+    transform: scale(1.12);
+}
+
+
+
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 25px;
+    background-color: #a8c49a;
+}
+
+.footer-link {
+    flex: 1;
+    min-width: 0;
+    width: 100px;
+    
+}
+
+.footer-link h4 {
+    color: #FFF3E6;
+}
+
+
+
